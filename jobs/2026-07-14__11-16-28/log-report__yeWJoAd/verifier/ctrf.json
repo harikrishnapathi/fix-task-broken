@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784008004.3271825,
+            "stop": 1784008004.3546796
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_criterion_1_report_exists_and_is_valid_json",
+                "status": "passed",
+                "duration": 0.0006046860000878951,
+                "start": 1784008004.3358502,
+                "stop": 1784008004.3382905,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_2_exact_keys",
+                "status": "passed",
+                "duration": 0.0004055209999478393,
+                "start": 1784008004.3384922,
+                "stop": 1784008004.3401852,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_3_total_requests_correct",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0004666390000238607,
+                "start": 1784008004.3403456,
+                "stop": 1784008004.349829,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_criterion_3_total_requests_correct():\n        \"\"\"instruction.md criterion 3: total_requests matches access.log line count.\"\"\"\n        report = json.loads(_load_report_raw())\n        expected_total, _, _ = _expected_stats()\n>       assert report[\"total_requests\"] == expected_total\nE       assert 7 == 6\n\n/tests/test_outputs.py:48: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_4_unique_ips_correct",
+                "status": "passed",
+                "duration": 0.00030406899998070003,
+                "start": 1784008004.34998,
+                "stop": 1784008004.3515408,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_5_top_path_correct",
+                "status": "passed",
+                "duration": 0.0003159720000667221,
+                "start": 1784008004.3516715,
+                "stop": 1784008004.3531835,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
